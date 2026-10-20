@@ -456,9 +456,9 @@ function Hero() {
                   {'Chirag'.split('').map((ch, k) => (
                     <motion.span
                       key={k}
-                      whileHover={{ y: -14, color: 'var(--accent)' }}
+                      whileHover={{ y: -14 }}
                       transition={{ type: 'spring', stiffness: 400, damping: 12 }}
-                      className="inline-block cursor-default"
+                      className="inline-block cursor-default transition-colors duration-200 hover:text-accent"
                     >
                       {ch}
                     </motion.span>
@@ -584,7 +584,7 @@ function Ticker() {
         {[...items, ...items].map((t, i) => (
           <span key={i} className="flex items-center font-mono text-xs tracking-[0.16em] uppercase">
             <span className="px-6 transition-colors hover:text-accent">{t}</span>
-            <span className={i % 3 === 1 ? 'text-accent2' : 'text-accent'}>{i % 3 === 1 ? '▼' : '▲'}</span>
+            <span className={i % 3 === 1 ? 'text-[var(--tick-down)]' : 'text-[var(--tick-up)]'}>{i % 3 === 1 ? '▼' : '▲'}</span>
           </span>
         ))}
       </motion.div>

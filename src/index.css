@@ -19,6 +19,9 @@
   --accent: #047857;
   --accent2: #b45309;
   --glow: rgba(4, 120, 87, 0.08);
+  /* Ticker strip is inverted (dark in light mode), so its markers use the other theme's accents */
+  --tick-up: #34d399;
+  --tick-down: #fbbf24;
   color-scheme: light;
 }
 /* Dark: near-black green with emerald */
@@ -29,6 +32,8 @@
   --accent: #34d399;
   --accent2: #fbbf24;
   --glow: rgba(52, 211, 153, 0.09);
+  --tick-up: #047857;
+  --tick-down: #b45309;
   color-scheme: dark;
 }
 
