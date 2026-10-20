@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --color-ink: var(--ink);
+  --color-panel: var(--panel);
+  --color-fg: var(--fg);
+  --color-accent: var(--accent);
+  --color-accent2: var(--accent2);
+}
+
+/* Light: warm paper with ledger green */
+:root {
+  --ink: #f4f1ea;
+  --panel: #fbfaf6;
+  --fg: #16181d;
+  --accent: #047857;
+  --accent2: #b45309;
+  --glow: rgba(4, 120, 87, 0.08);
+  color-scheme: light;
+}
+/* Dark: near-black green with emerald */
+:root.dark {
+  --ink: #0a0c0b;
+  --panel: #121614;
+  --fg: #ecebe6;
+  --accent: #34d399;
+  --accent2: #fbbf24;
+  --glow: rgba(52, 211, 153, 0.09);
+  color-scheme: dark;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  background: var(--ink);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  font-size: 16.5px;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.4s, color 0.4s;
+}
+::selection { background: color-mix(in srgb, var(--accent) 30%, transparent); }
+
+.serif { font-family: var(--font-serif); font-weight: 600; letter-spacing: -0.018em; word-spacing: 0.04em; font-variation-settings: "opsz" 96, "SOFT" 30; }
+.serif-i { font-family: var(--font-serif); font-style: italic; font-weight: 500; font-variation-settings: "opsz" 96, "SOFT" 100; color: var(--accent); padding-right: 0.04em; }
+.nums { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
+
+.wash {
+  background:
+    radial-gradient(60% 50% at 75% 20%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%),
+    radial-gradient(40% 40% at 10% 90%, color-mix(in srgb, var(--accent2) 8%, transparent), transparent 70%);
+}
+.rule-grid {
+  background-image: linear-gradient(color-mix(in srgb, var(--fg) 6%, transparent) 1px, transparent 1px);
+  background-size: 100% 48px;
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
+}
+
+.spot { position: relative; overflow: hidden; }
+.spot::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.3s;
+  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), var(--glow), transparent 65%);
+}
+.spot:hover::before { opacity: 1; }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { animation: marquee 40s linear infinite; will-change: transform; }
+.marquee:hover { animation-play-state: paused; }
+
