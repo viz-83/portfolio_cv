@@ -1,4 +1,4 @@
-// All content below follows "Chirag V Resume - FPA Optimized v4.pdf".
+// All content below follows "Chirag V Resume - FPA Optimized v8.pdf".
 
 export const profile = {
   name: 'Chirag V',
@@ -120,7 +120,7 @@ export const skills = [
   { group: 'FP&A & Reporting', items: ['Financial Analysis & Reporting', 'Variance Analysis', 'P&L & Balance Sheet Reporting', 'Budget vs Actual', 'Budgeting & Forecasting', 'Cost Center Reporting', 'Month-end Close', 'Multi-currency Reporting'] },
   { group: 'Tools', items: ['Microsoft Excel', 'Power BI', 'SAP Business Objects', 'Optimize Spend', 'Optimize Insight', 'Jira', 'StudyQuest'] },
   { group: 'Accounting & Controls', items: ['General Ledger & Journal Entries', 'Accruals & Payables', 'Account & Bank Reconciliation', 'Financial Controls', 'Audit Support', 'Exchange Rate & Currency Updates'] },
-  { group: 'Market Data & Vendor Cost Control', items: ['Invoice Reconciliation', 'Vendor & Contract Administration', 'Inventory Management', 'Bloomberg', 'FactSet', 'Refinitiv', 'Thomson Reuters', 'NYSE', 'ICE'] },
+  { group: 'Market Data & Vendor Cost Control', items: ['Invoice Reconciliation', 'Vendor & Contract Administration', 'Inventory Management', 'Bloomberg', 'FactSet', 'Refinitiv', 'Thomson Reuters', 'NYSE', 'ICE', 'OPRA'] },
   { group: 'Process & Collaboration', items: ['Process Improvement & Automation', 'SLA, TAT & Quality Management', 'Documentation & SOPs', 'Stakeholder Management', 'Cross-functional Collaboration'] },
 ]
 
