@@ -1,28 +1,30 @@
+// All content below follows "Chirag V Resume - FPA Optimized v4.pdf".
+
 export const profile = {
   name: 'Chirag V',
   role: 'Financial Planning & Analysis Professional',
   tagline:
-    '7 years across financial reporting, general ledger, accruals, reconciliations and variance analysis.',
+    '7+ years across financial planning and analysis, variance analysis, budgeting and forecasting support, general ledger, accruals and reconciliations.',
   email: 'chiraggowda1996@gmail.com',
   phone: '+91 74060 68479',
   linkedin: 'https://linkedin.com/in/chirag-v-gowda-320b69139',
   location: 'Bangalore, India',
   summary:
-    'Finance professional with 7 years of experience in financial analysis, reporting and operations, now focused on FP&A (Financial Planning & Analysis). Hands-on with P&L and balance sheet variance analysis, accrual tracking, general ledger, reconciliations and audit support across APAC and EMEA, using SAP Business Objects, Power BI and Excel. Known for accuracy, strong controls and dependable delivery in SLA-driven environments.',
+    'FP&A-oriented Finance and Market Data Operations professional with 7+ years of experience in financial planning and analysis, variance analysis, budgeting and forecasting support, general ledger accounting, accrual management, account reconciliations, cost center reporting and vendor cost control across core banking and asset-management clients. Currently managing internal auditing, cost budgeting and contract renewals for Oppenheimer & Co. through TRG Screen, supporting month-end close, budget-vs-actual reporting and multi-currency reporting. Previously at AT&T, delivered monthly P&L and balance sheet reporting across APAC and EMEA. Skilled in Excel, Power BI, SAP Business Objects and audit support.',
 }
 
 export const focus = [
   {
     title: 'Analysis & reporting',
-    text: 'Monthly P&L and balance sheet variance analysis, accrual tracking and management reporting in SAP Business Objects, Power BI and Excel.',
+    text: 'Monthly P&L and balance sheet reporting across APAC and EMEA, variance analysis against budget and prior period, and budget-vs-actual and multi-currency reporting.',
   },
   {
-    title: 'Controls & accuracy',
-    text: 'GL and accrual reviews, journal entries, bank and balance sheet reconciliations, and audit packs for external auditors.',
+    title: 'Controls & month-end close',
+    text: 'GL and accrual reviews, journal entries, bank and balance sheet reconciliations, month-end close reporting by cost center, and audit packs for external auditors.',
   },
   {
-    title: 'Process improvement',
-    text: 'A centralized invoice-query tracker, SOP maintenance and cross-training, supporting automation that reduces manual effort.',
+    title: 'Cost control & process improvement',
+    text: 'Contract-to-invoice reconciliation, cost allocations across cost centers, a centralized invoice query tracker, and automation that reduced manual effort.',
   },
 ]
 
@@ -35,10 +37,16 @@ export const experience = [
     period: '05/2026 – Present',
     place: 'Bangalore',
     points: [
-      'Own end-to-end market data invoice processing and reconciliation for global vendors, keeping payment cycles timely and accurate.',
-      'Built a centralized invoice-query tracker, cutting reliance on scattered email threads and improving visibility of open items.',
-      'Run quarterly Refinitiv exchange-rate uploads and NY / Non-London recharge activities.',
-      'Cross-train teammates on invoice processing and MDSL, and contribute to automation that reduces manual effort.',
+      'Manage end-to-end contract processing and invoice reconciliation for global vendors, sustaining 99%+ accuracy and 100% on-time payments while cutting invoice backlog by ~30%.',
+      'Use Optimize Spend to process contracts and generate month-end reports; use Optimize Insight to deliver 99% accuracy in collection of data processed at month end and to manage inventory and user bases for 100+ subscriptions.',
+      'Maintain market data inventory records and vendor declarations for 100+ subscriptions, processing contracts through Optimize Spend services along with user lists at 99% accuracy, keeping cost reporting audit-ready.',
+      'Reconcile vendor invoices to contracts and inventory, investigating discrepancies and identifying ~$60K in billing errors and credits annually (cost savings).',
+      'Perform month-end close activities, pulling reports by cost center and account to ensure accuracy of cost reporting.',
+      "Maintain contract worksheets and prepare the client's monthly expense report, including cost allocations across 10+ cost centers and exchange-rate approvals, with zero posting errors.",
+      'Train team members on invoice, contract and software tool procedures, resolving ~95% of onshore stakeholder and vendor queries within SLA and cutting onboarding time by ~40%.',
+      'Drive process improvement and automation initiatives that reduced manual effort by ~10 hours per month and strengthened controls and turnaround.',
+      'Process uploads across contracts against user lists to identify active versus terminated users, delivering 100% inventory updates based on services.',
+      'Hold regular follow-ups with clients and vendors on contract expiries to drive service renewals based on requirements, improving renewal turnaround by 35–40%.',
     ],
   },
   {
@@ -48,11 +56,15 @@ export const experience = [
     period: '07/2022 – 04/2026',
     place: 'APAC & EMEA',
     points: [
-      'Used SAP Business Objects and Power BI for accrual tracking, reporting and management analysis.',
-      'Ran daily and monthly bank reconciliations holding ~99.9% alignment with bank statements.',
-      'Prepared 50+ manual journal entries monthly; reviewed accruals and GL across multiple countries, lifting accuracy ~25%.',
-      'Prepared audit packs and reconciliations for external auditors; supported entity controller payroll and balance-sheet work.',
-      'Partnered with cash management and legal on fund utilization analysis for quarterly reviews.',
+      'Used SAP Business Objects and Power BI for accrual tracking, financial reporting and management analysis across APAC and EMEA, supporting 6+ country entities.',
+      'Prepared and maintained control files for 40+ P&L and balance sheet accounts, performing monthly variance analysis against budget and prior period to improve reporting accuracy.',
+      'Supported Entity Controller activities through payroll and balance sheet reconciliations, ensuring complete documentation and financial controls.',
+      'Coordinated with external auditors by preparing audit packs and reconciliations, supporting 4+ audit cycles and reducing follow-up queries by ~30%.',
+      'Performed employee-benefit calculations for 300+ employees monthly, covering benefit claims, overtime payments and leave accruals with high reporting accuracy.',
+      'Executed daily and monthly bank reconciliations across 8+ accounts, maintaining approximately 99.9% alignment between internal records and bank statements.',
+      'Partnered with cash management and legal teams to analyze fund utilization and financial health for quarterly reviews and cash forecasting.',
+      'Prepared 50+ manual journal entries monthly, ensuring accurate ledger records and compliance with accounting standards.',
+      'Reviewed monthly accruals and GL records across multiple countries, contributing to an estimated 25% improvement in financial accuracy and a ~1-day faster month-end close.',
     ],
   },
   {
@@ -63,9 +75,13 @@ export const experience = [
     period: '03/2021 – 07/2022',
     place: 'Pension operations',
     points: [
-      'Processed 1,000+ monthly pension benefit transactions to defined accuracy and SLA targets.',
-      'Prepared journal entries and daily reconciliations; resolved calculation issues and exceptions.',
-      'Maintained SOPs and trained backup associates to protect business continuity.',
+      'Processed 1,000+ monthly pension benefit transactions, including estimates, terminations and final payments, while meeting 99%+ accuracy and SLA requirements.',
+      'Prepared journal entries and performed daily accounting reconciliations to support accurate client-level financial reporting.',
+      'Investigated system calculation issues and processing exceptions, resolving 95%+ of discrepancies within accuracy and turnaround standards.',
+      'Collaborated with cross-functional teams to evaluate client processes, resolve operational issues and improve workflow continuity.',
+      'Maintained and enhanced process-specific SOPs while training 3 backup associates, strengthening business continuity and knowledge coverage.',
+      'Partnered with the Inventory team to analyze high-volume financial data supporting monthly disbursement reporting.',
+      'Supported audit, compliance and client-facing teams by resolving queries, preparing documentation and ensuring process alignment.',
     ],
   },
   {
@@ -74,33 +90,43 @@ export const experience = [
     domain: 'accenture.com',
     client: 'Client: Morgan Stanley',
     period: '08/2019 – 03/2021',
-    place: 'Accounts payable',
+    place: 'Financial operations',
     points: [
-      'Kept the team on SLA, turnaround and quality benchmarks; handled escalations.',
-      'Maintained 100% accuracy in assigned accounts payable activities.',
-      'Produced weekly and monthly reports analysing performance trends.',
+      'Maintained team adherence to SLA, turnaround-time and quality benchmarks, consistently achieving 98%+ across financial operations.',
+      'Handled escalation-related queries and took on additional processes while maintaining service continuity.',
+      'Generated weekly and monthly reports and analyzed BOI and performance metrics to identify trends, supporting ~15% efficiency improvement opportunities.',
+      'Supported multiple sub-processes during resource constraints, ensuring timely delivery of 100% of deliverables.',
+      'Processed vendor loans and credit-related activities per documentation and client-specific requirements.',
+      'Verified payment elections and supported access requests per customer instructions and established controls.',
+      'Managed vendor communications, reconciliations and critical financial activities independently while maintaining processing standards.',
+      'Maintained 100% accuracy in assigned accounts payable activities through adherence to defined procedures and quality controls.',
     ],
   },
   {
     role: 'Intern',
     company: 'Tulasi Concrete Ltd.',
     period: '03/2019 – 05/2019',
-    place: 'Bengaluru',
-    points: ['Researched entrepreneurial growth and management; supported market surveys and brand promotion.'],
+    place: 'Bengaluru, Karnataka',
+    points: [
+      'Conducted research on "Entrepreneurial Growth and Management."',
+      'Supported brand-promotion and market-survey activities to understand customer and market dynamics.',
+      'Participated in live-trade exposure during market hours and attended seminars covering web design, personality development and time management.',
+      'Participated in a national conference focused on Goods and Services Tax (GST).',
+    ],
   },
 ]
 
 export const skills = [
-  { group: 'FP&A & Reporting', items: ['Financial Analysis', 'Variance Analysis', 'P&L & Balance Sheet', 'Accruals', 'Budgeting & Forecasting', 'Financial Modelling', 'Management Reporting'] },
-  { group: 'Tools', items: ['Excel', 'Power BI', 'SAP Business Objects', 'SAP MM', 'Jira'] },
-  { group: 'Accounting & Controls', items: ['General Ledger', 'Journal Entries', 'Bank Reconciliation', 'Accounts Payable', 'Audit Support', 'Financial Controls'] },
-  { group: 'Market Data Exposure', items: ['Invoice Reconciliation', 'Vendor Management', 'Bloomberg', 'FactSet', 'Refinitiv'] },
-  { group: 'Process & Collaboration', items: ['Process Improvement', 'SOPs', 'Stakeholder Management', 'SLA / TAT', 'Cross-functional Collaboration'] },
+  { group: 'FP&A & Reporting', items: ['Financial Analysis & Reporting', 'Variance Analysis', 'P&L & Balance Sheet Reporting', 'Budget vs Actual', 'Budgeting & Forecasting', 'Cost Center Reporting', 'Month-end Close', 'Multi-currency Reporting'] },
+  { group: 'Tools', items: ['Microsoft Excel', 'Power BI', 'SAP Business Objects', 'Optimize Spend', 'Optimize Insight', 'Jira', 'StudyQuest'] },
+  { group: 'Accounting & Controls', items: ['General Ledger & Journal Entries', 'Accruals & Payables', 'Account & Bank Reconciliation', 'Financial Controls', 'Audit Support', 'Exchange Rate & Currency Updates'] },
+  { group: 'Market Data & Vendor Cost Control', items: ['Invoice Reconciliation', 'Vendor & Contract Administration', 'Inventory Management', 'Bloomberg', 'FactSet', 'Refinitiv', 'Thomson Reuters', 'NYSE', 'ICE'] },
+  { group: 'Process & Collaboration', items: ['Process Improvement & Automation', 'SLA, TAT & Quality Management', 'Documentation & SOPs', 'Stakeholder Management', 'Cross-functional Collaboration'] },
 ]
 
 export const achievements = [
-  { title: 'Star Performer — two-time recipient', text: 'Identified billing duplications, corrected critical processing errors and reconciled vendor master records.' },
-  { title: 'Core Value Champion — Q1 2020', text: 'Recognized for process improvements and alignment with organizational values.' },
+  { title: 'Star Performer — two-time recipient', text: 'Recognized for identifying billing duplications, correcting critical processing errors and successfully reconciling vendor master records.' },
+  { title: 'Core Value Champion — Q1 2020', text: 'Recognized for contributing to process improvements and demonstrating alignment with organizational values.' },
 ]
 
 export const education = [
@@ -112,10 +138,11 @@ export const certs = [
   'SAP MM – Materials Management',
   'Financial Reporting & Accounting Analysis',
   'Budgeting & Forecasting',
-  'Managerial & Cost Accounting',
+  'Managerial Accounting & Bookkeeping (Cost Accounting)',
   'Payroll Management',
-  'Financial Modelling',
-  'GST',
+  'Financial Fundamentals Modelling',
   'C Programming',
+  'Goods & Services Tax (GST)',
   'Web Designing',
+  'Personality Development & Time Management',
 ]

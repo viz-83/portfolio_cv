@@ -560,7 +560,7 @@ function Hero() {
 }
 
 function Ticker() {
-  const items = ['FP&A', 'Variance Analysis', 'Budgeting & Forecasting', 'Financial Modelling', 'Power BI', 'SAP Business Objects', 'Excel', 'General Ledger', 'Accruals', 'Reconciliations', 'Audit Support', 'Management Reporting']
+  const items = ['FP&A', 'Variance Analysis', 'Budget vs Actual', 'Budgeting & Forecasting', 'Month-end Close', 'Cost Center Reporting', 'Power BI', 'SAP Business Objects', 'Excel', 'General Ledger', 'Accruals', 'Reconciliations', 'Audit Support']
   const base = useMotionValue(0)
   const { scrollY } = useScroll()
   const velocity = useSpring(useVelocity(scrollY), { damping: 50, stiffness: 400 })
@@ -620,7 +620,7 @@ function Experience() {
   const [i, setI] = useState(0)
   const job = experience[i]
   return (
-    <Section id="experience" num="02" eyebrow="Experience" title={<>Seven years across <span className="serif-i">global</span> finance teams.</>}>
+    <Section id="experience" num="02" eyebrow="Experience" title={<>7+ years across <span className="serif-i">global</span> finance teams.</>}>
       <div className="grid gap-8 lg:grid-cols-[260px_1fr]">
         <div role="tablist" aria-label="Companies" className="-mx-6 flex gap-1 overflow-x-auto px-6 pb-1 [scrollbar-width:none] lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0">
           {experience.map((j, k) => (
